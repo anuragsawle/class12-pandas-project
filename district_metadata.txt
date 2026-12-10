@@ -1,4 +1,0 @@
-District|Division|Major_Mandi_Focus
-Badwani|Indore Division|Tomato, Onion, Okra
-Khandwa|Indore Division|Onion, Potato, Chilli
-Khargone|Indore Division|Garlic, Chilli, Coriander
